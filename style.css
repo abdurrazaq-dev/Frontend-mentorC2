@@ -1,0 +1,52 @@
+body{
+    background-color: #0D1A2D;
+    margin: 0;
+    font-family: sans-serif;
+    color: white;
+}
+.cl{
+    cursor: pointer;
+    position: fixed;
+    margin: auto;
+    inset: 0;
+    padding: 15px;
+    background-color: #15273F;
+    max-height: 450px;
+    width: 230px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px 5px black;
+
+}
+.cl img{
+   width: 100%;
+  border-radius: 6px;
+ 
+}
+p{
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.p1{
+    text-align: left;
+}
+.p2{
+    text-align: right;
+    margin-left: 2rem;
+}
+.styled-hr{
+    color: #15273F;
+  
+}
+.cl .img2 {
+    width: 30px;  /* Set a fixed size for the avatar image */
+    height: 30px; /* Keep it square */
+    border-radius: 50%; /* Make the image circular */
+    
+    display: inline-block;
+    vertical-align: middle;
+    margin-top: 10px;
+   margin-right: 10px;
+    border: 2px solid #fff; /* Optional: white border around the avatar */
+}
